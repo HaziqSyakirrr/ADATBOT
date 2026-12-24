@@ -1,10 +1,11 @@
 """PART: WAN IMRAN. ADATBOT chat screen. Run with: streamlit run app.py"""
 import streamlit as st
 
+import rupa
 from adatbot import AdatBot
 from adatbot.engine import TOPICS
 
-st.set_page_config(page_title="ADATBOT", page_icon="💬", layout="centered")
+st.set_page_config(page_title="ADATBOT", page_icon="🪁", layout="centered")
 
 UI = {
     "en": {"tagline": "Ask about Malaysian customs and etiquette, in English or Malay.",
@@ -21,6 +22,12 @@ UI = {
            "limits": "Maklumat umum sahaja. Adat berbeza mengikut keluarga, negeri dan kaum. Ini bukan hukum agama atau nasihat undang-undang."},
 }
 
+WELCOME = """**Selamat datang ke ADATBOT!** Tanya saya tentang adat, adab dan pantang larang di Malaysia.
+
+**Welcome to ADATBOT!** Ask me about customs, manners and taboos in Malaysia."""
+# First questions on the empty screen: entry id and the language shown when the reply language is Auto.
+STARTERS = [("taboos_04", "ms"), ("dress_05", "en"), ("festivals_02", "ms"), ("worship_02", "en")]
+
 
 @st.cache_resource
 def load_bot():
@@ -28,6 +35,7 @@ def load_bot():
 
 
 bot = load_bot()
+st.html(rupa.CSS)
 state = st.session_state
 state.setdefault("messages", [])
 state.setdefault("pending", None)    # entry ids offered as A and B in the last turn
@@ -69,10 +77,9 @@ with st.sidebar:
         state.messages, state.pending, state.queued = [], None, None
         st.rerun()
 
-st.title("ADATBOT")
-st.write(ui["tagline"])
+st.html(rupa.banner(ui["tagline"]))
 
-typed = st.chat_input(ui["input"])
+typed = st.chat_input(ui["input"], key="question")
 if typed:
     state.queued = (typed, None)
 if state.queued:
@@ -82,6 +89,16 @@ if state.queued:
     if state.messages[-1]["reply"].lang != ui_lang:
         st.rerun()  # redraw the labels in the new language
 
+welcome = st.empty()  # keeps its place, so the buttons disappear at once after the first question
+if not state.messages:
+    with welcome.container().chat_message("assistant", avatar=rupa.BOT_AVATAR):
+        st.write(WELCOME)
+        st.caption("Cuba tanya / Try asking")
+        columns = st.columns(2)
+        for i, (entry_id, lang) in enumerate(STARTERS):
+            q = bot.by_id[entry_id][f"question_{forced or lang}"]
+            columns[i % 2].button(q, key=f"start_{entry_id}", on_click=ask, args=(q, entry_id), width="stretch")
+
 for n, message in enumerate(state.messages):
     if message["role"] == "user":
         with st.chat_message("user", avatar=":material/person:"):
@@ -90,7 +107,7 @@ for n, message in enumerate(state.messages):
     reply = message["reply"]
     words = UI[reply.lang]
     newest = n == len(state.messages) - 1
-    with st.chat_message("assistant", avatar=":material/forum:"):
+    with st.chat_message("assistant", avatar=rupa.BOT_AVATAR):
         st.write(reply.text)
         for s in reply.sources:
             st.caption(f"{words['sources']}: [{s['title']}]({s['url']}) ({words['checked']} {s['date_checked']})")
@@ -118,4 +135,4 @@ for n, message in enumerate(state.messages):
                     st.dataframe(matches, hide_index=True)
                     st.write(f"**Decision:** {reply.kind} (threshold {t['threshold']}, margin {t['margin']})")
 
-st.caption(ui["limits"])
+st.html(f'<p class="limits">{ui["limits"]}</p>')
