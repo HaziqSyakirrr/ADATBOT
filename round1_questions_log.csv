@@ -1,0 +1,99 @@
+﻿question,language,expected_id,given,score,result
+"I'm packing for Kuala Lumpur, what kind of clothes are appropriate?",en,dress_01,public_04,0.459,wrong answer
+Are bare shoulders and hot pants a problem?,en,dress_02,dress_02,0.306,correct
+What's that long loose blouse Malay ladies wear called?,en,dress_03,dress_03 or greetings_02,0.367,"asked, right option offered"
+Kain yang dililit kat pinggang lelaki masa raya tu apa?,ms,dress_05,dress_05,0.64,correct
+Bila biasanya orang Cina pakai cheongsam?,ms,dress_07,dress_07,0.639,correct
+"Saya dijemput ke majlis kahwin kawan Melayu, patut pakai apa?",ms,dress_08,dress_08,0.513,correct
+What do Iban people wear on special occasions?,en,dress_10,festivals_08 or dress_10,0.274,"asked, right option offered"
+Cara nak tegur orang yang baru jumpa di Malaysia,ms,greetings_01,fallback,0.244,missed (said not sure)
+Can I shake a Malay girl's hand?,en,greetings_02,greetings_02,0.855,correct
+"He touched his chest after we shook hands, what was that for?",en,greetings_03,greetings_03,0.505,correct
+Is it ok to call the lady at the food stall aunty?,en,greetings_05,greetings_05,0.447,correct
+"Kalau nak tunjuk arah, jari mana yang sopan?",ms,greetings_06,greetings_06,0.519,correct
+How can I signal a waiter to come to my table?,en,greetings_07,greetings_07,0.33,correct
+Kenapa kena bagi barang guna tangan kanan?,ms,greetings_08,greetings_08,0.61,correct
+Is staring straight into an older person's eyes disrespectful?,en,greetings_10,greetings_10,0.365,correct
+"I'm left-handed, is that a problem at dinner?",en,dining_01,greetings_08,0.291,wrong answer
+Air dalam teko atas meja kedai mamak tu untuk minum ke?,ms,dining_03,dining_03,0.52,correct
+Where should I leave my chopsticks when I'm done?,en,dining_04,dining_04,0.334,correct
+"Tuan rumah asyik tambah nasi, macam mana nak cakap tak nak?",ms,dining_05,dining_05,0.484,correct
+Do I need to eat every last bit of food on my plate?,en,dining_06,dining_06,0.404,correct
+"My Hindu neighbour is coming for dinner, what meat should I avoid?",en,dining_07,fallback,0.216,missed (said not sure)
+Boleh ke cedok lauk guna sudu yang saya dah pakai?,ms,dining_09,dining_09,0.386,correct
+Masuk rumah orang kena buka selipar ke?,ms,visits_01,visits_01,0.86,correct
+What small present can I take to my host family?,en,visits_02,visits_05,0.351,wrong answer
+Is a bottle of wine a suitable gift for my Malay boss?,en,visits_03,visits_03,0.46,correct
+Boleh ke bagi dompet kulit kepada kawan Hindu?,ms,visits_05,visits_05,0.478,correct
+"Someone gave me a present, should I unwrap it right away?",en,visits_06,visits_06,0.356,correct
+"Pertama kali pergi open house raya, apa yang perlu saya jaga?",ms,visits_07,visits_07,0.486,correct
+Apa beza bersila dengan bersimpuh?,ms,visits_08,visits_08,0.841,correct
+Berapa patut letak dalam sampul untuk kahwin kawan Cina?,ms,visits_09,festivals_03,0.515,wrong answer
+Can I just show up at my friend's place without telling them?,en,visits_10,fallback,0.182,missed (said not sure)
+What do I say to greet someone in the afternoon in Malay?,en,language_01,greetings_01,0.38,wrong answer
+"Orang cakap terima kasih, kita balas apa?",ms,language_02,language_02,0.798,correct
+How to apologise if I bump into someone in Malay,en,language_03,language_03,0.651,correct
+"Someone said assalamualaikum to me but I'm Christian, how do I respond?",en,language_05,language_05,0.565,correct
+"Nak panggil cikgu perempuan yang dah kahwin, Cik atau Puan?",ms,language_06,language_06,0.533,correct
+Kenapa nama orang India ada a/l?,ms,language_07,language_07,0.377,correct
+Why does everyone add lah to their sentences?,en,language_09,language_09,0.465,correct
+How do I tell the cook I can't take spicy food in Malay?,en,language_10,language_10,0.455,correct
+Do female tourists need a headscarf at Masjid Negara?,en,worship_01,worship_01 or worship_03,0.383,"asked, right option offered"
+"Kawan saya bukan Islam, boleh dia masuk masjid tengok dalam?",ms,worship_02,worship_02,0.781,correct
+What are the dos and don'ts once I'm inside a mosque?,en,worship_03,worship_03,0.481,correct
+Is it okay to go up Batu Caves in a mini skirt?,en,worship_04,worship_04,0.467,correct
+Tokong Cina ada peraturan apa untuk pelawat?,ms,worship_06,worship_06,0.561,correct
+How many hands do I hold the joss stick with?,en,worship_07,worship_07,0.696,correct
+Boleh ke rakam gambar orang tengah solat?,ms,worship_08,worship_08,0.338,correct
+"I want to look around a church on Sunday, any rules?",en,worship_09,greetings_10 or worship_09,0.299,"asked, right option offered"
+"Kenapa jalan jem teruk sebelum raya, semua orang balik kampung?",ms,festivals_01,festivals_01,0.317,correct
+Do I have to give my nephews green envelopes at Eid?,en,festivals_02,festivals_01,0.387,wrong answer
+Is RM40 okay for an ang pow?,en,festivals_03,festivals_03,0.655,correct
+Boleh tak basuh rambut hari pertama Tahun Baru Cina?,ms,festivals_04,festivals_04,0.666,correct
+Why do my Indian neighbours light oil lamps?,en,festivals_05,festivals_05,0.289,correct
+What are those colourful patterns on the floor at the mall in November?,en,festivals_06,festivals_06,0.41,correct
+When do people in Sarawak celebrate the end of the rice harvest?,en,festivals_08,festivals_08,0.529,correct
+Pertandingan ratu cantik masa pesta di Sabah tu nama apa?,ms,festivals_09,festivals_09,0.354,correct
+"I don't drink, what if they offer me tuak?",en,festivals_10,festivals_10,0.672,correct
+Is it alright to ruffle a little boy's hair?,en,taboos_01,taboos_01,0.426,correct
+Boleh ke lunjur kaki menghala ke orang lain?,ms,taboos_02,taboos_02,0.332,correct
+Kenapa nenek larang saya kerat kuku lepas Isyak?,ms,taboos_04,taboos_04,0.58,correct
+"My grandma says I shouldn't sing while cooking, why?",en,taboos_05,taboos_05,0.498,correct
+Kenapa mak suruh balik sebelum senja?,ms,taboos_06,fallback,0.232,missed (said not sure)
+Tiga orang bergambar sekali kenapa orang tak bagi?,ms,taboos_08,taboos_08,0.478,correct
+Why does my condo skip the fourth floor?,en,taboos_09,visits_08,0.275,wrong answer
+Is it safe to joke about the Sultan?,en,taboos_10,taboos_10,0.416,correct
+Kenapa puasa tahun ni lagi awal dari tahun lepas?,ms,ramadan_01,festivals_04 or ramadan_01,0.39,"asked, right option offered"
+"I'm not Muslim, do I also have to skip lunch in the fasting month?",en,ramadan_02,ramadan_03,0.77,wrong answer
+Mana nak cari lunch tengah hari bulan Ramadan?,ms,ramadan_03,ramadan_03,0.715,correct
+What do Muslims eat first when the sun sets in Ramadan?,en,ramadan_05,ramadan_01,0.393,wrong answer
+Bubur yang masjid bagi free tu nama apa?,ms,ramadan_06,ramadan_06,0.552,correct
+Is beer considered haram?,en,ramadan_08,ramadan_08,0.383,correct
+Macam mana nak pastikan kedai makan ada sijil halal?,ms,ramadan_09,ramadan_09,0.547,correct
+Pejabat tutup awal ke bulan puasa?,ms,ramadan_10,ramadan_01,0.612,wrong answer
+Suami isteri boleh berpegangan tangan kat mall?,ms,public_01,public_01,0.38,correct
+Is vaping allowed in cafes?,en,public_02,public_02,0.772,correct
+Kalau buang puntung rokok merata-rata kena apa?,ms,public_03,public_03,0.607,correct
+Do I wait for passengers to get out before boarding the MRT?,en,public_04,public_04,0.266,correct
+Perlu ke bangun bila nampak ibu mengandung dalam tren?,ms,public_06,greetings_06,0.278,wrong answer
+"The hotel messed up my booking, how do I raise it without offending anyone?",en,public_08,fallback,0.168,missed (said not sure)
+"My friend said ""I'll see how"" when I invited him, is that a no?",en,public_09,fallback,0.218,missed (said not sure)
+When was the national ideology declared?,en,public_10,public_10,0.289,correct
+What is the population of Malaysia?,en,OOS,fallback,0.094,correct
+Can you book me a flight to Langkawi?,en,OOS,fallback,0.051,correct
+Siapa perdana menteri Malaysia sekarang?,ms,OOS,fallback,0.051,correct
+How do I cook rendang?,en,OOS,fallback,0.049,correct
+Tolong buat karangan tentang alam sekitar,ms,OOS,fallback,0.062,correct
+What's the exchange rate for ringgit today?,en,OOS,fallback,0.153,correct
+Macam mana nak baiki tayar pancit?,ms,OOS,fallback,0.025,correct
+Is it going to rain tomorrow?,en,OOS,fallback,0.055,correct
+Who is the best badminton player in the world?,en,OOS,fallback,0.031,correct
+Ubat apa untuk demam?,ms,OOS,fallback,0.034,correct
+What are the opening hours of the Petronas Towers?,en,OOS,fallback,0.249,correct
+Boleh ajar saya matematik tambahan?,ms,OOS,fallback,0.238,correct
+How do I get a Malaysian driving licence?,en,OOS,fallback,0.047,correct
+Tell me a joke,en,OOS,fallback,0.046,correct
+Berapa gaji jurutera perisian?,ms,OOS,fallback,0.024,correct
+How do Japanese people bow at business meetings?,en,OOS,fallback,0.188,correct
+Cadangkan filem seram yang best,ms,OOS,fallback,0.031,correct
+What is the best way to learn Java?,en,OOS,fallback,0.026,correct

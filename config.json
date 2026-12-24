@@ -1,0 +1,7 @@
+{
+  "word_weight": 0.8,
+  "threshold": 0.26,
+  "margin": 0.03,
+  "sure": 0.7,
+  "coverage_power": 0.5
+}

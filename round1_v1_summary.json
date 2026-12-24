@@ -1,0 +1,130 @@
+{
+  "questions": 98,
+  "in_domain": 80,
+  "off_topic": 18,
+  "config": {
+    "word_weight": 0.7,
+    "threshold": 0.22,
+    "margin": 0.02,
+    "sure": 0.7
+  },
+  "retrieval": {
+    "adatbot": {
+      "n": 80,
+      "top1": 0.7125,
+      "recall_at_3": 0.8625,
+      "mrr": 0.7989791666666667
+    },
+    "baseline_plain_tfidf": {
+      "n": 80,
+      "top1": 0.625,
+      "recall_at_3": 0.7625,
+      "mrr": 0.7204501488095238
+    },
+    "adatbot_english": {
+      "n": 45,
+      "top1": 0.6222222222222222,
+      "recall_at_3": 0.8,
+      "mrr": 0.7326296296296296
+    },
+    "adatbot_malay": {
+      "n": 35,
+      "top1": 0.8285714285714286,
+      "recall_at_3": 0.9428571428571428,
+      "mrr": 0.8842857142857142
+    }
+  },
+  "replies_in_domain": {
+    "wrong answer": 20,
+    "correct": 55,
+    "asked, right option offered": 2,
+    "missed (said not sure)": 2,
+    "asked, no right option": 1
+  },
+  "replies_off_topic": {
+    "correct": 14,
+    "asked, no right option": 2,
+    "wrong answer": 2
+  },
+  "topic_report": {
+    "dining": {
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.8571428571428571,
+      "support": 7.0
+    },
+    "dress": {
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "f1-score": 0.8333333333333334,
+      "support": 7.0
+    },
+    "festivals": {
+      "precision": 0.6923076923076923,
+      "recall": 1.0,
+      "f1-score": 0.8181818181818182,
+      "support": 9.0
+    },
+    "greetings": {
+      "precision": 0.625,
+      "recall": 0.625,
+      "f1-score": 0.625,
+      "support": 8.0
+    },
+    "language": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 8.0
+    },
+    "off_topic": {
+      "precision": 0.875,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.8235294117647058,
+      "support": 18.0
+    },
+    "public": {
+      "precision": 0.8571428571428571,
+      "recall": 0.75,
+      "f1-score": 0.8,
+      "support": 8.0
+    },
+    "ramadan": {
+      "precision": 0.875,
+      "recall": 0.875,
+      "f1-score": 0.875,
+      "support": 8.0
+    },
+    "taboos": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 8.0
+    },
+    "visits": {
+      "precision": 0.6363636363636364,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.7,
+      "support": 9.0
+    },
+    "worship": {
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "f1-score": 0.9411764705882353,
+      "support": 8.0
+    },
+    "accuracy": 0.8061224489795918,
+    "macro avg": {
+      "precision": 0.823349630167812,
+      "recall": 0.8069985569985569,
+      "f1-score": 0.8073187952867098,
+      "support": 98.0
+    },
+    "weighted avg": {
+      "precision": 0.8232275094519993,
+      "recall": 0.8061224489795918,
+      "f1-score": 0.8072148339855422,
+      "support": 98.0
+    }
+  }
+}

@@ -1,0 +1,99 @@
+﻿question,expected_id
+"I'm packing for Kuala Lumpur, what kind of clothes are appropriate?",dress_01
+Are bare shoulders and hot pants a problem?,dress_02
+What's that long loose blouse Malay ladies wear called?,dress_03
+Kain yang dililit kat pinggang lelaki masa raya tu apa?,dress_05
+Bila biasanya orang Cina pakai cheongsam?,dress_07
+"Saya dijemput ke majlis kahwin kawan Melayu, patut pakai apa?",dress_08
+What do Iban people wear on special occasions?,dress_10
+Cara nak tegur orang yang baru jumpa di Malaysia,greetings_01
+Can I shake a Malay girl's hand?,greetings_02
+"He touched his chest after we shook hands, what was that for?",greetings_03
+Is it ok to call the lady at the food stall aunty?,greetings_05
+"Kalau nak tunjuk arah, jari mana yang sopan?",greetings_06
+How can I signal a waiter to come to my table?,greetings_07
+Kenapa kena bagi barang guna tangan kanan?,greetings_08
+Is staring straight into an older person's eyes disrespectful?,greetings_10
+"I'm left-handed, is that a problem at dinner?",dining_01
+Air dalam teko atas meja kedai mamak tu untuk minum ke?,dining_03
+Where should I leave my chopsticks when I'm done?,dining_04
+"Tuan rumah asyik tambah nasi, macam mana nak cakap tak nak?",dining_05
+Do I need to eat every last bit of food on my plate?,dining_06
+"My Hindu neighbour is coming for dinner, what meat should I avoid?",dining_07
+Boleh ke cedok lauk guna sudu yang saya dah pakai?,dining_09
+Masuk rumah orang kena buka selipar ke?,visits_01
+What small present can I take to my host family?,visits_02
+Is a bottle of wine a suitable gift for my Malay boss?,visits_03
+Boleh ke bagi dompet kulit kepada kawan Hindu?,visits_05
+"Someone gave me a present, should I unwrap it right away?",visits_06
+"Pertama kali pergi open house raya, apa yang perlu saya jaga?",visits_07
+Apa beza bersila dengan bersimpuh?,visits_08
+Berapa patut letak dalam sampul untuk kahwin kawan Cina?,visits_09
+Can I just show up at my friend's place without telling them?,visits_10
+What do I say to greet someone in the afternoon in Malay?,language_01
+"Orang cakap terima kasih, kita balas apa?",language_02
+How to apologise if I bump into someone in Malay,language_03
+"Someone said assalamualaikum to me but I'm Christian, how do I respond?",language_05
+"Nak panggil cikgu perempuan yang dah kahwin, Cik atau Puan?",language_06
+Kenapa nama orang India ada a/l?,language_07
+Why does everyone add lah to their sentences?,language_09
+How do I tell the cook I can't take spicy food in Malay?,language_10
+Do female tourists need a headscarf at Masjid Negara?,worship_01
+"Kawan saya bukan Islam, boleh dia masuk masjid tengok dalam?",worship_02
+What are the dos and don'ts once I'm inside a mosque?,worship_03
+Is it okay to go up Batu Caves in a mini skirt?,worship_04
+Tokong Cina ada peraturan apa untuk pelawat?,worship_06
+How many hands do I hold the joss stick with?,worship_07
+Boleh ke rakam gambar orang tengah solat?,worship_08
+"I want to look around a church on Sunday, any rules?",worship_09
+"Kenapa jalan jem teruk sebelum raya, semua orang balik kampung?",festivals_01
+Do I have to give my nephews green envelopes at Eid?,festivals_02
+Is RM40 okay for an ang pow?,festivals_03
+Boleh tak basuh rambut hari pertama Tahun Baru Cina?,festivals_04
+Why do my Indian neighbours light oil lamps?,festivals_05
+What are those colourful patterns on the floor at the mall in November?,festivals_06
+When do people in Sarawak celebrate the end of the rice harvest?,festivals_08
+Pertandingan ratu cantik masa pesta di Sabah tu nama apa?,festivals_09
+"I don't drink, what if they offer me tuak?",festivals_10
+Is it alright to ruffle a little boy's hair?,taboos_01
+Boleh ke lunjur kaki menghala ke orang lain?,taboos_02
+Kenapa nenek larang saya kerat kuku lepas Isyak?,taboos_04
+"My grandma says I shouldn't sing while cooking, why?",taboos_05
+Kenapa mak suruh balik sebelum senja?,taboos_06
+Tiga orang bergambar sekali kenapa orang tak bagi?,taboos_08
+Why does my condo skip the fourth floor?,taboos_09
+Is it safe to joke about the Sultan?,taboos_10
+Kenapa puasa tahun ni lagi awal dari tahun lepas?,ramadan_01
+"I'm not Muslim, do I also have to skip lunch in the fasting month?",ramadan_02
+Mana nak cari lunch tengah hari bulan Ramadan?,ramadan_03
+What do Muslims eat first when the sun sets in Ramadan?,ramadan_05
+Bubur yang masjid bagi free tu nama apa?,ramadan_06
+Is beer considered haram?,ramadan_08
+Macam mana nak pastikan kedai makan ada sijil halal?,ramadan_09
+Pejabat tutup awal ke bulan puasa?,ramadan_10
+Suami isteri boleh berpegangan tangan kat mall?,public_01
+Is vaping allowed in cafes?,public_02
+Kalau buang puntung rokok merata-rata kena apa?,public_03
+Do I wait for passengers to get out before boarding the MRT?,public_04
+Perlu ke bangun bila nampak ibu mengandung dalam tren?,public_06
+"The hotel messed up my booking, how do I raise it without offending anyone?",public_08
+"My friend said ""I'll see how"" when I invited him, is that a no?",public_09
+When was the national ideology declared?,public_10
+What is the population of Malaysia?,OOS
+Can you book me a flight to Langkawi?,OOS
+Siapa perdana menteri Malaysia sekarang?,OOS
+How do I cook rendang?,OOS
+Tolong buat karangan tentang alam sekitar,OOS
+What's the exchange rate for ringgit today?,OOS
+Macam mana nak baiki tayar pancit?,OOS
+Is it going to rain tomorrow?,OOS
+Who is the best badminton player in the world?,OOS
+Ubat apa untuk demam?,OOS
+What are the opening hours of the Petronas Towers?,OOS
+Boleh ajar saya matematik tambahan?,OOS
+How do I get a Malaysian driving licence?,OOS
+Tell me a joke,OOS
+Berapa gaji jurutera perisian?,OOS
+How do Japanese people bow at business meetings?,OOS
+Cadangkan filem seram yang best,OOS
+What is the best way to learn Java?,OOS

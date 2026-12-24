@@ -1,0 +1,63 @@
+﻿question,expected_id
+are there any clothing rules for travellers here,dress_01
+is it fine if I walk around in tank top and shorts,dress_02
+baju apa lelaki melayu pakai untuk hari raya,dress_04
+"my colleague invited me to her kenduri, what do I put on",dress_08
+kenapa kuning tak digalakkan,dress_09
+should I offer my hand to a muslim lady,greetings_02
+kenapa budak cium tangan atuk nenek,greetings_04
+is it impolite to use my index finger to show direction,greetings_06
+boleh tak saya hulur duit guna tangan kiri,greetings_08
+kenapa orang bongkok sikit bila lalu depan mak ayah,greetings_09
+do locals really eat rice with fingers,dining_02
+penyepit cacak atas nasi tu kenapa salah,dining_04
+"I am full, how to say no to more food",dining_05
+makan sambil jalan ok ke,dining_10
+do I need to leave my shoes outside the house,visits_01
+"nak pergi rumah kawan, elok bawa apa",visits_02
+why shouldn't I give a clock to my chinese friend,visits_04
+kalau dapat hadiah boleh terus buka tak,visits_06
+how much cash for a wedding dinner,visits_09
+what is thank you in malay,language_02
+cara jawab salam assalamualaikum,language_05
+what is the difference between bin and binti,language_07
+how to ask for a discount at the night market,language_08
+baju apa sesuai untuk ke masjid,worship_01
+"I am not muslim, may I go inside the masjid",worship_02
+boleh pakai short pergi batu caves,worship_04
+rules when visiting a chinese temple,worship_06
+may I snap pictures inside the temple,worship_08
+siapa selalu bagi duit raya,festivals_02
+things you must not do on chinese new year,festivals_04
+apa orang india buat pagi deepavali,festivals_05
+what do people carry at thaipusam,festivals_07
+bila sambutan kaamatan,festivals_09
+kenapa marah bila orang pegang kepala,taboos_01
+sitting on pillows gives you boils?,taboos_03
+potong kuku malam kenapa tak elok,taboos_04
+bersiul malam malam dalam rumah panggil ular,taboos_07
+why is there no 4th floor in the lift,taboos_09
+can I drink water in front of my fasting friend,ramadan_02
+ada kedai makan buka siang hari masa puasa tak,ramadan_03
+bazar ramadan tutup pukul berapa,ramadan_04
+how to check whether food is certified halal,ramadan_09
+can I kiss my girlfriend in the park,public_01
+kena saman berapa kalau hisap rokok di kedai mamak,public_02
+what happens if I throw rubbish on the street,public_03
+lelaki tersalah naik koc perempuan,public_05
+which side do I stand on the escalator,public_07
+sebutkan prinsip rukun negara,public_10
+what is the capital of france,OOS
+how do I reset my wifi password,OOS
+siapa menang piala dunia,OOS
+berapa harga iphone sekarang,OOS
+write me a python program,OOS
+cuaca esok di ipoh,OOS
+recommend a cheap hotel in penang,OOS
+resipi nasi lemak,OOS
+how to renew my passport,OOS
+what is machine learning,OOS
+macam mana nak daftar kursus di ukm,OOS
+best laptop for students,OOS
+jadual bas ke kuantan,OOS
+solve 3x plus 5 equals 20,OOS
