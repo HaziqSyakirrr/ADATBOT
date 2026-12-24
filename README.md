@@ -25,7 +25,7 @@ Then open http://localhost:8501.
 
 | Member | Part | Files |
 | --- | --- | --- |
-| Wan Imran Asyraf bin Wan Abdul Manan | Search engine, reply rules, chat screen | `adatbot/`, `app.py`,  `config.json`,  |
+| Wan Imran Asyraf bin Wan Abdul Manan | Search engine, reply rules, chat screen and its look | `adatbot/`, `app.py`, `rupa.py`, `config.json`, `.streamlit/` |
 | Muhammad Aiman bin Aswadi | Notebook part 1, sources | `data/kb_part1_aiman.csv`, `data/sources.csv` |
 | Haziq Syakir bin Saipul Zahri | Notebook part 2, evaluation | `data/kb_part2_haziq.csv`, `eval/` |
 
