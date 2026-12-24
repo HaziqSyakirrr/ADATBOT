@@ -13,20 +13,19 @@ You need Python 3.10 or newer. The first run needs internet to install libraries
 After that the bot works offline.
 
 - Windows: double-click `run_windows.bat`
-- Mac or Linux: `sh run_mac_linux.sh`
 
 Or type:
 
     python -m pip install -r requirements.txt
     python -m streamlit run app.py
 
-Then open http://localhost:8501. For a text-only version, run `python cli.py`.
+Then open http://localhost:8501. 
 
 ## Who is responsible for what
 
 | Member | Part | Files |
 | --- | --- | --- |
-| Wan Imran Asyraf bin Wan Abdul Manan | Search engine, reply rules, chat screen | `adatbot/`, `app.py`, `cli.py`, `config.json`, `tests/` |
+| Wan Imran Asyraf bin Wan Abdul Manan | Search engine, reply rules, chat screen | `adatbot/`, `app.py`,  `config.json`,  |
 | Muhammad Aiman bin Aswadi | Notebook part 1, sources | `data/kb_part1_aiman.csv`, `data/sources.csv` |
 | Haziq Syakir bin Saipul Zahri | Notebook part 2, evaluation | `data/kb_part2_haziq.csv`, `eval/` |
 
@@ -41,8 +40,7 @@ extra phrasings with ` | `. Source ids must exist in `data/sources.csv`. Restart
     python eval/evaluate.py my_questions.csv   # your own questions
     python eval/sample_chats.py                # the 10 documented chats
     python eval/tune.py                        # settings search, practice questions only
-    python -m pip install pytest
-    python -m pytest tests                     # automatic checks
+                
 
 Question files need two columns, `question` and `expected_id`. Use `OOS` for off-topic.
 Files that start with `round1_v1` in `eval/results` are the first version's scores.
